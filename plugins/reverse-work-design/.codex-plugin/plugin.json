@@ -1,0 +1,37 @@
+{
+  "name": "reverse-work-design",
+  "version": "0.1.0",
+  "description": "目標から必要条件を逆算し、ボトルネックと実行可能なタスクへ落とすスキル",
+  "author": {
+    "name": "NaokiOouchi",
+    "url": "https://github.com/NaokiOouchi"
+  },
+  "homepage": "https://github.com/NaokiOouchi/ouchi-agent-skills",
+  "repository": "https://github.com/NaokiOouchi/ouchi-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "reverse-planning",
+    "strategy",
+    "execution",
+    "agent-skill",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Reverse Work Design",
+    "shortDescription": "目標から必要条件を逆算し、実行可能なタスクに変える",
+    "longDescription": "目標の直前に必要な状態から逆向きにたどり、相手の動機、信用、証拠、接点、提供能力などの隠れた前提を明らかにします。最初のボトルネックを特定し、成果物、受け入れ条件、検証方法、依存関係、最初の一手を持つタスクへ変換します。",
+    "developerName": "NaokiOouchi",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Planning"
+    ],
+    "websiteURL": "https://github.com/NaokiOouchi/ouchi-agent-skills",
+    "defaultPrompt": [
+      "この目標から逆算し、達成前に必要な状態と現在のボトルネックを整理して",
+      "この事業目標を、成果物と検証方法を持つ実行タスクまで分解して",
+      "顧客に話を聞いてもらうまでに必要な信用、接点、証拠、最初の文面を逆算して"
+    ]
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reverse Work Design"
+  short_description: "Reverse-plan goals into tasks"
+  default_prompt: "Use $reverse-work-design to work backward from my goal into prerequisites, bottlenecks, and executable tasks."
