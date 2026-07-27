@@ -1,0 +1,37 @@
+{
+  "name": "decision-intelligence-ja",
+  "version": "0.1.0",
+  "description": "事実・仮説・価値観を分け、意思決定と次の行動まで導く日本語スキル",
+  "author": {
+    "name": "NaokiOouchi",
+    "url": "https://github.com/NaokiOouchi"
+  },
+  "homepage": "https://github.com/NaokiOouchi/ouchi-agent-skills",
+  "repository": "https://github.com/NaokiOouchi/ouchi-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "decision-intelligence",
+    "decision-making",
+    "japanese",
+    "agent-skill",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "意思決定リサーチ",
+    "shortDescription": "事実・仮説・価値観を分け、意思決定と行動まで導く",
+    "longDescription": "情報が多い、不確実性が高い、本人の判断基準が曖昧といった状況を日本語で整理します。重要な事実の確認、仮説の反証、選択肢とシナリオの比較、暫定推奨、本人の決定、最初の行動、見直し条件まで導きます。",
+    "developerName": "NaokiOouchi",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Research"
+    ],
+    "websiteURL": "https://github.com/NaokiOouchi/ouchi-agent-skills",
+    "defaultPrompt": [
+      "この判断を、事実・解釈・仮説・価値判断・不明点に分けて整理して",
+      "複数の選択肢を比較し、暫定推奨と次の行動を決めて",
+      "この事業仮説を反証し、継続・変更・中止の条件を作って"
+    ]
+  }
+}

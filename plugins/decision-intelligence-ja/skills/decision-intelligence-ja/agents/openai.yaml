@@ -1,0 +1,4 @@
+interface:
+  display_name: "意思決定リサーチ"
+  short_description: "事実・仮説・価値観を分け、意思決定と行動まで導く日本語スキル"
+  default_prompt: "Use $decision-intelligence-ja to organize this decision, verify the important facts, and decide the next action in Japanese."
